@@ -30,6 +30,156 @@
     "example": "The butterfly fluttered past the flowers."
   },
   {
+    "age": 0,
+    "term": "acorn",
+    "meaning": "The nut that grows on an oak tree.",
+    "example": "An acorn fell beside my shoe."
+  },
+  {
+    "age": 0,
+    "term": "apron",
+    "meaning": "Something you wear over your clothes to keep them clean.",
+    "example": "I wore an apron to paint."
+  },
+  {
+    "age": 0,
+    "term": "basket",
+    "meaning": "A container for carrying things.",
+    "example": "We put the apples in a basket."
+  },
+  {
+    "age": 0,
+    "term": "blanket",
+    "meaning": "A warm cover for a bed or your body.",
+    "example": "I pulled the blanket up to my chin."
+  },
+  {
+    "age": 0,
+    "term": "bloom",
+    "meaning": "To open into a flower.",
+    "example": "The tulips bloom in spring."
+  },
+  {
+    "age": 0,
+    "term": "boot",
+    "meaning": "A shoe that covers your ankle or part of your leg.",
+    "example": "I pulled on a boot before going out in the rain."
+  },
+  {
+    "age": 0,
+    "term": "breeze",
+    "meaning": "A light wind.",
+    "example": "A breeze moved the leaves."
+  },
+  {
+    "age": 0,
+    "term": "burrow",
+    "meaning": "A hole or tunnel where an animal lives.",
+    "example": "The rabbit hid in its burrow."
+  },
+  {
+    "age": 0,
+    "term": "button",
+    "meaning": "A small piece that fastens clothes when pushed through a hole.",
+    "example": "I pushed the button through the hole in my coat."
+  },
+  {
+    "age": 0,
+    "term": "cuddle",
+    "meaning": "To hold someone close in a gentle way.",
+    "example": "I cuddled my teddy bear."
+  },
+  {
+    "age": 0,
+    "term": "crumb",
+    "meaning": "A tiny piece of bread or another food.",
+    "example": "A crumb fell off my toast."
+  },
+  {
+    "age": 0,
+    "term": "deck",
+    "meaning": "A flat outdoor platform attached to a building.",
+    "example": "We ate lunch on the deck."
+  },
+  {
+    "age": 0,
+    "term": "dimple",
+    "meaning": "A small dent in your cheek that may show when you smile.",
+    "example": "A dimple appeared when she smiled."
+  },
+  {
+    "age": 0,
+    "term": "doorbell",
+    "meaning": "A bell you ring to tell someone you are at the door.",
+    "example": "I rang the doorbell and waited."
+  },
+  {
+    "age": 0,
+    "term": "feather",
+    "meaning": "One of the light, soft parts that cover a bird.",
+    "example": "We saw a blue feather on the ground."
+  },
+  {
+    "age": 0,
+    "term": "gallop",
+    "meaning": "To run fast like a horse.",
+    "example": "We watched the horse gallop across the field."
+  },
+  {
+    "age": 0,
+    "term": "giggle",
+    "meaning": "To laugh in short, light sounds.",
+    "example": "The silly hat made me giggle."
+  },
+  {
+    "age": 0,
+    "term": "glow",
+    "meaning": "To give off a soft light.",
+    "example": "The night-light began to glow."
+  },
+  {
+    "age": 0,
+    "term": "grin",
+    "meaning": "To smile with your mouth wide.",
+    "example": "The puppet made me grin."
+  },
+  {
+    "age": 0,
+    "term": "hatch",
+    "meaning": "To come out of an egg.",
+    "example": "We watched a chick hatch."
+  },
+  {
+    "age": 0,
+    "term": "heel",
+    "meaning": "The back part of your foot.",
+    "example": "My sock slipped down over my heel."
+  },
+  {
+    "age": 0,
+    "term": "hollow",
+    "meaning": "Empty inside.",
+    "example": "The hollow log had room for a small animal."
+  },
+  {
+    "age": 0,
+    "term": "hop",
+    "meaning": "To make a short jump.",
+    "example": "I can hop on one foot."
+  },
+  {
+    "age": 0,
+    "term": "meadow",
+    "meaning": "An open place covered with grass.",
+    "example": "We saw wildflowers in the meadow."
+  },
+  {
+    "age": 0,
+    "term": "nibble",
+    "meaning": "To take very small bites.",
+    "example": "The rabbit began to nibble a carrot."
+  },
+  {
     "age": 1,
     "term": "glimpse",
     "meaning": "A quick look at something.",
@@ -60,6 +210,156 @@
     "example": "Everyone contributed an idea to the class project."
   },
   {
+    "age": 1,
+    "term": "accurate",
+    "meaning": "Correct and free from mistakes.",
+    "example": "The map gave us an accurate distance."
+  },
+  {
+    "age": 1,
+    "term": "attempt",
+    "meaning": "To try to do something.",
+    "example": "I will attempt the harder puzzle tomorrow."
+  },
+  {
+    "age": 1,
+    "term": "boundary",
+    "meaning": "A line or edge that marks where an area ends.",
+    "example": "The fence marks the boundary of the garden."
+  },
+  {
+    "age": 1,
+    "term": "classify",
+    "meaning": "To sort things into groups based on what they share.",
+    "example": "We classified the rocks by how they looked."
+  },
+  {
+    "age": 1,
+    "term": "compare",
+    "meaning": "To look at two or more things for similarities or differences.",
+    "example": "We compared the sizes of the leaves."
+  },
+  {
+    "age": 1,
+    "term": "compose",
+    "meaning": "To create a piece of music or writing.",
+    "example": "She learned to compose a short song."
+  },
+  {
+    "age": 1,
+    "term": "concentrate",
+    "meaning": "To give your attention to one thing.",
+    "example": "I went somewhere quiet to concentrate."
+  },
+  {
+    "age": 1,
+    "term": "confirm",
+    "meaning": "To check that something is true or settled.",
+    "example": "We called to confirm when the library would open."
+  },
+  {
+    "age": 1,
+    "term": "coordinate",
+    "meaning": "To organize people or activities so they work together.",
+    "example": "He helped coordinate the school clean-up."
+  },
+  {
+    "age": 1,
+    "term": "demonstrate",
+    "meaning": "To show how something works by doing it.",
+    "example": "The coach demonstrated how to pass the ball."
+  },
+  {
+    "age": 1,
+    "term": "describe",
+    "meaning": "To tell what something is like.",
+    "example": "I described the bird by its color and size."
+  },
+  {
+    "age": 1,
+    "term": "detect",
+    "meaning": "To notice or discover something that is hard to see or hear.",
+    "example": "We used a sensor to detect movement."
+  },
+  {
+    "age": 1,
+    "term": "distinguish",
+    "meaning": "To notice the difference between similar things.",
+    "example": "Can you distinguish the two bird calls?"
+  },
+  {
+    "age": 1,
+    "term": "efficient",
+    "meaning": "Using time, effort, or materials well.",
+    "example": "Sorting the books by size was an efficient way to pack them."
+  },
+  {
+    "age": 1,
+    "term": "evidence",
+    "meaning": "Information that helps show whether something is true.",
+    "example": "The tracks were evidence that an animal had passed by."
+  },
+  {
+    "age": 1,
+    "term": "frequent",
+    "meaning": "Happening often.",
+    "example": "Frequent breaks helped us stay focused."
+  },
+  {
+    "age": 1,
+    "term": "generous",
+    "meaning": "Willing to share or give more than expected.",
+    "example": "Our neighbors were generous with their time."
+  },
+  {
+    "age": 1,
+    "term": "identify",
+    "meaning": "To recognize and name something.",
+    "example": "We used a guide to identify the tree."
+  },
+  {
+    "age": 1,
+    "term": "illustrate",
+    "meaning": "To make an idea clearer with a picture or example.",
+    "example": "A drawing helped illustrate how the seed grows."
+  },
+  {
+    "age": 1,
+    "term": "immerse",
+    "meaning": "To put something fully into a liquid.",
+    "example": "Immerse the cloth in water before washing it."
+  },
+  {
+    "age": 1,
+    "term": "interpret",
+    "meaning": "To explain what something means.",
+    "example": "We learned to interpret the symbols on the map."
+  },
+  {
+    "age": 1,
+    "term": "observe",
+    "meaning": "To watch or notice carefully.",
+    "example": "We observed how the shadow moved during the day."
+  },
+  {
+    "age": 1,
+    "term": "organize",
+    "meaning": "To put things into a useful order.",
+    "example": "I organized my notes by topic."
+  },
+  {
+    "age": 1,
+    "term": "precise",
+    "meaning": "Exact and clearly stated.",
+    "example": "Use precise measurements when you mix the ingredients."
+  },
+  {
+    "age": 1,
+    "term": "sequence",
+    "meaning": "The order in which things happen or are arranged.",
+    "example": "We drew each step in the correct sequence."
+  },
+  {
     "age": 2,
     "term": "concise",
     "meaning": "Giving the needed information in a few words.",
@@ -88,5 +388,155 @@
     "term": "prioritize",
     "meaning": "To decide which things deserve attention first.",
     "example": "We prioritized the repairs that would make the room usable."
+  },
+  {
+    "age": 2,
+    "term": "ambiguous",
+    "meaning": "Open to more than one reasonable interpretation.",
+    "example": "The instructions were ambiguous about when the work was due."
+  },
+  {
+    "age": 2,
+    "term": "anticipate",
+    "meaning": "To expect something and sometimes prepare for it.",
+    "example": "We anticipated delays and left early."
+  },
+  {
+    "age": 2,
+    "term": "approximate",
+    "meaning": "Close to the true amount or value but not exact.",
+    "example": "The approximate distance is five kilometers."
+  },
+  {
+    "age": 2,
+    "term": "articulate",
+    "meaning": "To express an idea clearly in words.",
+    "example": "She articulated why the schedule needed to change."
+  },
+  {
+    "age": 2,
+    "term": "assess",
+    "meaning": "To judge the condition, quality, or importance of something.",
+    "example": "We assessed the damage before choosing a repair."
+  },
+  {
+    "age": 2,
+    "term": "attribute",
+    "meaning": "To say that something happened because of a particular cause.",
+    "example": "They attributed the improvement to regular practice."
+  },
+  {
+    "age": 2,
+    "term": "bolster",
+    "meaning": "To support or strengthen something.",
+    "example": "The new observations bolstered her argument."
+  },
+  {
+    "age": 2,
+    "term": "candid",
+    "meaning": "Honest and direct about what you think or feel.",
+    "example": "He gave a candid account of what went wrong."
+  },
+  {
+    "age": 2,
+    "term": "clarify",
+    "meaning": "To make an idea or statement easier to understand.",
+    "example": "Could you clarify which deadline applies to us?"
+  },
+  {
+    "age": 2,
+    "term": "collaborate",
+    "meaning": "To work with others toward a shared result.",
+    "example": "The two teams collaborated on a new design."
+  },
+  {
+    "age": 2,
+    "term": "compelling",
+    "meaning": "Very convincing or able to hold your attention.",
+    "example": "She gave a compelling explanation for the change."
+  },
+  {
+    "age": 2,
+    "term": "comprehensive",
+    "meaning": "Covering nearly all the important parts of a subject.",
+    "example": "The guide offers a comprehensive overview of the process."
+  },
+  {
+    "age": 2,
+    "term": "concede",
+    "meaning": "To admit that a point is true, often after disagreeing.",
+    "example": "I conceded that her route was shorter."
+  },
+  {
+    "age": 2,
+    "term": "conciliatory",
+    "meaning": "Intended to reduce disagreement and restore goodwill.",
+    "example": "His conciliatory reply helped restart the conversation."
+  },
+  {
+    "age": 2,
+    "term": "consolidate",
+    "meaning": "To combine separate things into one stronger or simpler whole.",
+    "example": "We consolidated the notes into a single report."
+  },
+  {
+    "age": 2,
+    "term": "context",
+    "meaning": "The details around an event or statement that help explain it.",
+    "example": "The earlier conversation provides context for her remark."
+  },
+  {
+    "age": 2,
+    "term": "credible",
+    "meaning": "Believable or worthy of trust.",
+    "example": "They looked for credible evidence before making a decision."
+  },
+  {
+    "age": 2,
+    "term": "deduce",
+    "meaning": "To reach a conclusion by reasoning from what you know.",
+    "example": "We deduced from the wet pavement that it had rained."
+  },
+  {
+    "age": 2,
+    "term": "deliberate",
+    "meaning": "Done on purpose and with thought.",
+    "example": "The choice to leave the room quiet was deliberate."
+  },
+  {
+    "age": 2,
+    "term": "discrepancy",
+    "meaning": "A difference between things that should agree.",
+    "example": "We found a discrepancy between the two totals."
+  },
+  {
+    "age": 2,
+    "term": "elaborate",
+    "meaning": "To give more detail about an idea or statement.",
+    "example": "The interviewer asked her to elaborate on the proposal."
+  },
+  {
+    "age": 2,
+    "term": "emphasize",
+    "meaning": "To give particular attention or importance to something.",
+    "example": "The report emphasizes the need for a clear schedule."
+  },
+  {
+    "age": 2,
+    "term": "equivalent",
+    "meaning": "Equal in value, meaning, or effect.",
+    "example": "The two expressions are equivalent."
+  },
+  {
+    "age": 2,
+    "term": "evaluate",
+    "meaning": "To judge how good, useful, or effective something is.",
+    "example": "We evaluated each design against the same criteria."
+  },
+  {
+    "age": 2,
+    "term": "explicit",
+    "meaning": "Stated clearly and directly, with little left to guess.",
+    "example": "The invitation was explicit about the start time."
   }
 ]
