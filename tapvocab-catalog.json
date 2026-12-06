@@ -1,0 +1,92 @@
+[
+  {
+    "age": 0,
+    "term": "pebble",
+    "meaning": "A small stone.",
+    "example": "We found a smooth pebble beside the path."
+  },
+  {
+    "age": 0,
+    "term": "sprout",
+    "meaning": "A little shoot that starts to grow from a seed.",
+    "example": "A green sprout poked out of the soil."
+  },
+  {
+    "age": 0,
+    "term": "snuggle",
+    "meaning": "To get close and comfortable.",
+    "example": "I snuggled under my blanket."
+  },
+  {
+    "age": 0,
+    "term": "drizzle",
+    "meaning": "Very light rain.",
+    "example": "A drizzle made the sidewalk damp."
+  },
+  {
+    "age": 0,
+    "term": "flutter",
+    "meaning": "To move with quick, light flaps.",
+    "example": "The butterfly fluttered past the flowers."
+  },
+  {
+    "age": 1,
+    "term": "glimpse",
+    "meaning": "A quick look at something.",
+    "example": "I caught a glimpse of the bird before it flew away."
+  },
+  {
+    "age": 1,
+    "term": "predict",
+    "meaning": "To say what you think will happen.",
+    "example": "We tried to predict how tall the plant would grow."
+  },
+  {
+    "age": 1,
+    "term": "gradual",
+    "meaning": "Happening slowly over time.",
+    "example": "We noticed a gradual change in the sky."
+  },
+  {
+    "age": 1,
+    "term": "reliable",
+    "meaning": "Able to be counted on.",
+    "example": "The library has a reliable internet connection."
+  },
+  {
+    "age": 1,
+    "term": "contribute",
+    "meaning": "To give something that helps a shared effort.",
+    "example": "Everyone contributed an idea to the class project."
+  },
+  {
+    "age": 2,
+    "term": "concise",
+    "meaning": "Giving the needed information in a few words.",
+    "example": "Her concise summary fit on one page."
+  },
+  {
+    "age": 2,
+    "term": "coherent",
+    "meaning": "Clear because the parts fit together logically.",
+    "example": "The group turned its notes into a coherent plan."
+  },
+  {
+    "age": 2,
+    "term": "resilient",
+    "meaning": "Able to recover after a setback.",
+    "example": "The resilient seedlings recovered after the storm."
+  },
+  {
+    "age": 2,
+    "term": "subtle",
+    "meaning": "Small or difficult to notice.",
+    "example": "There was a subtle difference between the two shades of blue."
+  },
+  {
+    "age": 2,
+    "term": "prioritize",
+    "meaning": "To decide which things deserve attention first.",
+    "example": "We prioritized the repairs that would make the room usable."
+  }
+]
