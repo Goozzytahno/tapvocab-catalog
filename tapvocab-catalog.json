@@ -180,6 +180,42 @@
     "example": "The rabbit began to nibble a carrot."
   },
   {
+    "age": 0,
+    "term": "join",
+    "meaning": "To do something together with other people.",
+    "example": "Can I join your game?"
+  },
+  {
+    "age": 0,
+    "term": "borrow",
+    "meaning": "To use something for a little while and then give it back.",
+    "example": "Can I borrow your blue crayon?"
+  },
+  {
+    "age": 0,
+    "term": "share",
+    "meaning": "To let someone else use or have some of what you have.",
+    "example": "Would you like to share my snack?"
+  },
+  {
+    "age": 0,
+    "term": "trade",
+    "meaning": "To give someone one thing and get something else in return.",
+    "example": "Do you want to trade stickers?"
+  },
+  {
+    "age": 0,
+    "term": "invite",
+    "meaning": "To ask someone to come or do something with you.",
+    "example": "Can we invite Maya to our picnic?"
+  },
+  {
+    "age": 0,
+    "term": "pretend",
+    "meaning": "To act as if something is true when it is make-believe.",
+    "example": "Let's pretend this box is a boat."
+  },
+  {
     "age": 1,
     "term": "glimpse",
     "meaning": "A quick look at something.",
@@ -360,6 +396,42 @@
     "example": "We drew each step in the correct sequence."
   },
   {
+    "age": 1,
+    "term": "suggest",
+    "meaning": "To offer an idea for someone to think about.",
+    "example": "I suggest we try the shorter route first."
+  },
+  {
+    "age": 1,
+    "term": "hesitate",
+    "meaning": "To pause because you are unsure what to do.",
+    "example": "If the instructions are confusing, don't hesitate to ask me."
+  },
+  {
+    "age": 1,
+    "term": "reassure",
+    "meaning": "To help someone feel less worried.",
+    "example": "Can you reassure Sam that we'll help with the presentation?"
+  },
+  {
+    "age": 1,
+    "term": "compromise",
+    "meaning": "To reach an agreement by each giving up part of what you want.",
+    "example": "Could we compromise and each pick one song?"
+  },
+  {
+    "age": 1,
+    "term": "misunderstand",
+    "meaning": "To get the wrong idea about what someone meant.",
+    "example": "I think I misunderstood you. Did you say Friday or Saturday?"
+  },
+  {
+    "age": 1,
+    "term": "prefer",
+    "meaning": "To like or want one option more than another.",
+    "example": "I'd prefer to meet after lunch, if that works for you."
+  },
+  {
     "age": 2,
     "term": "concise",
     "meaning": "Giving the needed information in a few words.",
@@ -538,5 +610,41 @@
     "term": "explicit",
     "meaning": "Stated clearly and directly, with little left to guess.",
     "example": "The invitation was explicit about the start time."
+  },
+  {
+    "age": 2,
+    "term": "melancholic",
+    "meaning": "Quietly sad or thoughtful.",
+    "example": "I like the song, even though it has a melancholic tone."
+  },
+  {
+    "age": 2,
+    "term": "wistful",
+    "meaning": "Feeling a gentle longing for something you miss or wish you had.",
+    "example": "I get a little wistful when I look at our old photos."
+  },
+  {
+    "age": 2,
+    "term": "ambivalent",
+    "meaning": "Having mixed feelings about something.",
+    "example": "I'm ambivalent about moving. I'm excited, but I'll miss my friends."
+  },
+  {
+    "age": 2,
+    "term": "understated",
+    "meaning": "Simple and subtle in a way that avoids drawing much attention.",
+    "example": "I like the design. It's understated, but it still feels finished."
+  },
+  {
+    "age": 2,
+    "term": "reconsider",
+    "meaning": "To think about a decision again and consider changing it.",
+    "example": "Would you reconsider if we moved the meeting to Friday?"
+  },
+  {
+    "age": 2,
+    "term": "reservation",
+    "meaning": "A concern or doubt about an idea or plan.",
+    "example": "I like the proposal, but I have one reservation about the timeline."
   }
 ]
