@@ -216,6 +216,306 @@
     "example": "Let's pretend this box is a boat."
   },
   {
+    "age": 0,
+    "term": "puddle",
+    "meaning": "A small pool of water on the ground.",
+    "example": "A leaf floated in the puddle."
+  },
+  {
+    "age": 0,
+    "term": "twig",
+    "meaning": "A small, thin branch.",
+    "example": "We used a twig to draw in the sand."
+  },
+  {
+    "age": 0,
+    "term": "scoop",
+    "meaning": "To pick something up with a curved tool.",
+    "example": "Use a spoon to scoop the rice into your bowl."
+  },
+  {
+    "age": 0,
+    "term": "splash",
+    "meaning": "To make drops of liquid fly around.",
+    "example": "Try not to splash water onto the floor."
+  },
+  {
+    "age": 0,
+    "term": "wobble",
+    "meaning": "To move unsteadily from side to side.",
+    "example": "The wheel began to wobble on the rough path."
+  },
+  {
+    "age": 0,
+    "term": "sniff",
+    "meaning": "To breathe in through your nose to smell something.",
+    "example": "The puppy stopped to sniff the grass."
+  },
+  {
+    "age": 0,
+    "term": "stomp",
+    "meaning": "To put your foot down hard and loudly.",
+    "example": "We stomp our feet to the beat."
+  },
+  {
+    "age": 0,
+    "term": "yawn",
+    "meaning": "To open your mouth wide and breathe in deeply.",
+    "example": "I start to yawn when I stay up late."
+  },
+  {
+    "age": 0,
+    "term": "whisper",
+    "meaning": "To speak very softly.",
+    "example": "Please whisper while the baby sleeps."
+  },
+  {
+    "age": 0,
+    "term": "wiggle",
+    "meaning": "To move in small, quick twists.",
+    "example": "Wiggle your toes inside your socks."
+  },
+  {
+    "age": 0,
+    "term": "tumble",
+    "meaning": "To fall or roll over and over.",
+    "example": "The empty boxes tumble down the hill."
+  },
+  {
+    "age": 0,
+    "term": "squeak",
+    "meaning": "A short, high sound.",
+    "example": "The old door made a squeak when I opened it."
+  },
+  {
+    "age": 0,
+    "term": "chirp",
+    "meaning": "A short, high sound made by a bird or insect.",
+    "example": "We heard a chirp from the nest."
+  },
+  {
+    "age": 0,
+    "term": "shell",
+    "meaning": "A hard cover that protects some animals or seeds.",
+    "example": "I found an empty shell on the beach."
+  },
+  {
+    "age": 0,
+    "term": "beak",
+    "meaning": "The hard part of a bird's mouth.",
+    "example": "The bird held a seed in its beak."
+  },
+  {
+    "age": 0,
+    "term": "pond",
+    "meaning": "A small area of still water.",
+    "example": "A frog hopped into the pond."
+  },
+  {
+    "age": 0,
+    "term": "moss",
+    "meaning": "A soft green plant that grows in low patches.",
+    "example": "Soft moss covered the damp rock."
+  },
+  {
+    "age": 0,
+    "term": "fern",
+    "meaning": "A plant with leaves divided into many small parts.",
+    "example": "A fern grew in the shade."
+  },
+  {
+    "age": 0,
+    "term": "shade",
+    "meaning": "A place where direct sunlight is blocked.",
+    "example": "We rested in the shade of a mango tree."
+  },
+  {
+    "age": 0,
+    "term": "dew",
+    "meaning": "Drops of water that form on cool surfaces.",
+    "example": "Dew sparkled on the grass at sunrise."
+  },
+  {
+    "age": 0,
+    "term": "bud",
+    "meaning": "A small part of a plant that can open into a leaf or flower.",
+    "example": "A pink bud appeared on the rosebush."
+  },
+  {
+    "age": 0,
+    "term": "stem",
+    "meaning": "The part of a plant that holds up leaves or flowers.",
+    "example": "The sunflower grew a tall stem."
+  },
+  {
+    "age": 0,
+    "term": "petal",
+    "meaning": "One of the often colorful parts of a flower.",
+    "example": "A yellow petal landed in my hand."
+  },
+  {
+    "age": 0,
+    "term": "thorn",
+    "meaning": "A sharp point on a plant.",
+    "example": "A thorn caught on my sleeve."
+  },
+  {
+    "age": 0,
+    "term": "trail",
+    "meaning": "A path through an outdoor place.",
+    "example": "We followed the trail through the woods."
+  },
+  {
+    "age": 0,
+    "term": "cliff",
+    "meaning": "A high, steep face of rock or earth.",
+    "example": "We saw a cliff across the river."
+  },
+  {
+    "age": 0,
+    "term": "ridge",
+    "meaning": "A long, narrow stretch of high ground.",
+    "example": "The goats walked along the ridge."
+  },
+  {
+    "age": 0,
+    "term": "slope",
+    "meaning": "Ground that goes upward or downward.",
+    "example": "We rolled a ball down the grassy slope."
+  },
+  {
+    "age": 0,
+    "term": "den",
+    "meaning": "A place where a wild animal rests or sleeps.",
+    "example": "The fox carried food back to its den."
+  },
+  {
+    "age": 0,
+    "term": "nest",
+    "meaning": "A home built by a bird or another animal.",
+    "example": "A bird carried soft grass to its nest."
+  },
+  {
+    "age": 0,
+    "term": "flock",
+    "meaning": "A group of birds or certain other animals.",
+    "example": "A flock of birds flew over the school."
+  },
+  {
+    "age": 0,
+    "term": "herd",
+    "meaning": "A group of animals that live or move together.",
+    "example": "A herd of cattle crossed the road."
+  },
+  {
+    "age": 0,
+    "term": "fin",
+    "meaning": "A flat body part a fish uses to swim or steer.",
+    "example": "A fin rose above the water."
+  },
+  {
+    "age": 0,
+    "term": "scale",
+    "meaning": "One of the small plates on the skin of many fish.",
+    "example": "A fish scale shone in the sunlight."
+  },
+  {
+    "age": 0,
+    "term": "paw",
+    "meaning": "The foot of an animal such as a dog or cat.",
+    "example": "The kitten lifted one paw."
+  },
+  {
+    "age": 0,
+    "term": "claw",
+    "meaning": "A sharp nail on an animal's toe.",
+    "example": "The kitten caught the cloth with one claw."
+  },
+  {
+    "age": 0,
+    "term": "leash",
+    "meaning": "A strap used to guide an animal.",
+    "example": "Ama clipped a leash onto the dog's collar."
+  },
+  {
+    "age": 0,
+    "term": "collar",
+    "meaning": "A band worn around an animal's neck.",
+    "example": "The dog's collar had a blue tag."
+  },
+  {
+    "age": 0,
+    "term": "bucket",
+    "meaning": "An open container with a handle.",
+    "example": "We filled a bucket with water."
+  },
+  {
+    "age": 0,
+    "term": "ladle",
+    "meaning": "A big, deep spoon used to serve liquids.",
+    "example": "Dad used a ladle to serve the soup."
+  },
+  {
+    "age": 0,
+    "term": "sieve",
+    "meaning": "A tool with small holes for separating materials.",
+    "example": "We shook the flour through a sieve."
+  },
+  {
+    "age": 0,
+    "term": "latch",
+    "meaning": "A small device that holds a door or gate shut.",
+    "example": "I lifted the latch to open the gate."
+  },
+  {
+    "age": 0,
+    "term": "knob",
+    "meaning": "A rounded handle or control.",
+    "example": "Turn the knob to open the door."
+  },
+  {
+    "age": 0,
+    "term": "stool",
+    "meaning": "A simple seat that usually has no back.",
+    "example": "She sat on a stool to tie her shoes."
+  },
+  {
+    "age": 0,
+    "term": "quilt",
+    "meaning": "A warm cover made of layers sewn together.",
+    "example": "Grandma spread a quilt on the bed."
+  },
+  {
+    "age": 0,
+    "term": "patch",
+    "meaning": "A piece of material used to cover a hole.",
+    "example": "Mum sewed a patch over the tear in my bag."
+  },
+  {
+    "age": 0,
+    "term": "hem",
+    "meaning": "The folded and sewn edge of a piece of cloth.",
+    "example": "The hem of my trousers got wet in the rain."
+  },
+  {
+    "age": 0,
+    "term": "zipper",
+    "meaning": "A fastener with rows of teeth that slide together.",
+    "example": "The zipper on my schoolbag got stuck."
+  },
+  {
+    "age": 0,
+    "term": "spool",
+    "meaning": "A small holder with thread or wire wound around it.",
+    "example": "A spool of red thread sat in the sewing box."
+  },
+  {
+    "age": 0,
+    "term": "hinge",
+    "meaning": "A part that lets a door or lid swing open and shut.",
+    "example": "The hinge squeaked when I opened the gate."
+  },
+  {
     "age": 1,
     "term": "glimpse",
     "meaning": "A quick look at something.",
@@ -432,6 +732,306 @@
     "example": "I'd prefer to meet after lunch, if that works for you."
   },
   {
+    "age": 1,
+    "term": "adapt",
+    "meaning": "To change to suit a new situation.",
+    "example": "We had to adapt when our match moved indoors."
+  },
+  {
+    "age": 1,
+    "term": "adjust",
+    "meaning": "To change something a little so it works better.",
+    "example": "Please adjust the chair so your feet touch the floor."
+  },
+  {
+    "age": 1,
+    "term": "align",
+    "meaning": "To put things in a straight line or proper position.",
+    "example": "Align the dots before you draw the line."
+  },
+  {
+    "age": 1,
+    "term": "arrange",
+    "meaning": "To put things in a particular order or position.",
+    "example": "Let's arrange the books by size."
+  },
+  {
+    "age": 1,
+    "term": "assemble",
+    "meaning": "To put separate pieces together.",
+    "example": "We worked together to assemble the shelf."
+  },
+  {
+    "age": 1,
+    "term": "assist",
+    "meaning": "To help someone do something.",
+    "example": "I'll assist the coach with setting out the cones."
+  },
+  {
+    "age": 1,
+    "term": "balance",
+    "meaning": "To keep something steady so it does not fall.",
+    "example": "Can you balance a book on your head?"
+  },
+  {
+    "age": 1,
+    "term": "calculate",
+    "meaning": "To work out a number using math.",
+    "example": "We used a ruler and grid to calculate the area."
+  },
+  {
+    "age": 1,
+    "term": "capture",
+    "meaning": "To record what something looks or sounds like.",
+    "example": "Try to capture the sunset in your photo."
+  },
+  {
+    "age": 1,
+    "term": "cautious",
+    "meaning": "Careful to avoid danger or mistakes.",
+    "example": "We were cautious on the slippery steps."
+  },
+  {
+    "age": 1,
+    "term": "challenge",
+    "meaning": "A task that takes effort or skill to do.",
+    "example": "The last clue was a challenge for our team."
+  },
+  {
+    "age": 1,
+    "term": "combine",
+    "meaning": "To join two or more things together.",
+    "example": "Combine the flour and water in a bowl."
+  },
+  {
+    "age": 1,
+    "term": "conclude",
+    "meaning": "To decide what is true after thinking about the facts.",
+    "example": "What can you conclude from these test results?"
+  },
+  {
+    "age": 1,
+    "term": "condition",
+    "meaning": "The state that something is in.",
+    "example": "The library book was still in good condition."
+  },
+  {
+    "age": 1,
+    "term": "conserve",
+    "meaning": "To use something carefully so it is not wasted.",
+    "example": "Turn off the tap to conserve water."
+  },
+  {
+    "age": 1,
+    "term": "construct",
+    "meaning": "To build or put something together.",
+    "example": "We used paper to construct a model bridge."
+  },
+  {
+    "age": 1,
+    "term": "contrast",
+    "meaning": "To show how two things are different.",
+    "example": "Our chart will contrast frogs and toads."
+  },
+  {
+    "age": 1,
+    "term": "convert",
+    "meaning": "To change something from one form to another.",
+    "example": "We used math to convert hours into minutes."
+  },
+  {
+    "age": 1,
+    "term": "deliver",
+    "meaning": "To take something to its intended person or place.",
+    "example": "The driver will deliver the books to our school."
+  },
+  {
+    "age": 1,
+    "term": "develop",
+    "meaning": "To make something grow, improve, or become more complete.",
+    "example": "You can develop your drawing skills with practice."
+  },
+  {
+    "age": 1,
+    "term": "diagram",
+    "meaning": "A drawing that shows how parts fit or work together.",
+    "example": "The diagram shows where the roots absorb water."
+  },
+  {
+    "age": 1,
+    "term": "distribute",
+    "meaning": "To give or spread things among people or places.",
+    "example": "Can you distribute these sheets to the class?"
+  },
+  {
+    "age": 1,
+    "term": "economical",
+    "meaning": "Using little money or few resources.",
+    "example": "Taking the bus was the most economical option."
+  },
+  {
+    "age": 1,
+    "term": "estimate",
+    "meaning": "To work out a rough amount without measuring exactly.",
+    "example": "I can estimate the distance by counting my steps."
+  },
+  {
+    "age": 1,
+    "term": "examine",
+    "meaning": "To look closely at something to learn about it.",
+    "example": "Use the lens to examine the leaf."
+  },
+  {
+    "age": 1,
+    "term": "expand",
+    "meaning": "To become bigger or make something bigger.",
+    "example": "A balloon will expand as you blow air into it."
+  },
+  {
+    "age": 1,
+    "term": "flexible",
+    "meaning": "Able to bend without breaking.",
+    "example": "A flexible branch bent in the wind."
+  },
+  {
+    "age": 1,
+    "term": "function",
+    "meaning": "The job or purpose of something.",
+    "example": "The main function of a lid is to cover a container."
+  },
+  {
+    "age": 1,
+    "term": "generate",
+    "meaning": "To produce or create something.",
+    "example": "The wind turbines generate electricity."
+  },
+  {
+    "age": 1,
+    "term": "improve",
+    "meaning": "To make or become better.",
+    "example": "Daily practice can improve your reading."
+  },
+  {
+    "age": 1,
+    "term": "include",
+    "meaning": "To make something part of a group or whole.",
+    "example": "Please include your name on the first page."
+  },
+  {
+    "age": 1,
+    "term": "indicate",
+    "meaning": "To show or point out something.",
+    "example": "The arrows indicate which way to go."
+  },
+  {
+    "age": 1,
+    "term": "invent",
+    "meaning": "To create something new for the first time.",
+    "example": "Our group tried to invent a new board game."
+  },
+  {
+    "age": 1,
+    "term": "investigate",
+    "meaning": "To study something carefully to find out what happened.",
+    "example": "Let's investigate why the lights went out."
+  },
+  {
+    "age": 1,
+    "term": "maintain",
+    "meaning": "To keep something in good condition or working order.",
+    "example": "We clean the tools to maintain them."
+  },
+  {
+    "age": 1,
+    "term": "measure",
+    "meaning": "To find the size, length, or amount of something.",
+    "example": "Use a cup to measure the water."
+  },
+  {
+    "age": 1,
+    "term": "method",
+    "meaning": "A planned way of doing something.",
+    "example": "We used a different method to solve the puzzle."
+  },
+  {
+    "age": 1,
+    "term": "modify",
+    "meaning": "To change part of something.",
+    "example": "I had to modify the pattern to fit my bag."
+  },
+  {
+    "age": 1,
+    "term": "monitor",
+    "meaning": "To check something regularly and notice changes.",
+    "example": "We monitor how the seedlings grow each day."
+  },
+  {
+    "age": 1,
+    "term": "pattern",
+    "meaning": "A design or order that repeats.",
+    "example": "Blue, red, blue, red made a simple pattern."
+  },
+  {
+    "age": 1,
+    "term": "potential",
+    "meaning": "The ability to do or become something in the future.",
+    "example": "This tiny seed has the potential to grow into a tree."
+  },
+  {
+    "age": 1,
+    "term": "practical",
+    "meaning": "Useful in everyday situations.",
+    "example": "Packing a spare pen is a practical idea."
+  },
+  {
+    "age": 1,
+    "term": "process",
+    "meaning": "A set of steps used to get a result.",
+    "example": "Our drawing shows the process of making paper."
+  },
+  {
+    "age": 1,
+    "term": "record",
+    "meaning": "To write down or save information for later.",
+    "example": "We record the temperature each morning."
+  },
+  {
+    "age": 1,
+    "term": "reduce",
+    "meaning": "To make something smaller or less.",
+    "example": "Turning off unused lights can reduce waste."
+  },
+  {
+    "age": 1,
+    "term": "reflect",
+    "meaning": "To think carefully about something that happened.",
+    "example": "We took time to reflect on our group project."
+  },
+  {
+    "age": 1,
+    "term": "restore",
+    "meaning": "To bring something back to a former condition.",
+    "example": "They worked to restore the old wooden bench."
+  },
+  {
+    "age": 1,
+    "term": "revise",
+    "meaning": "To change or improve something after checking it.",
+    "example": "I plan to revise my story before handing it in."
+  },
+  {
+    "age": 1,
+    "term": "rotate",
+    "meaning": "To turn around a point or center.",
+    "example": "Rotate the knob to make the fan turn faster."
+  },
+  {
+    "age": 1,
+    "term": "select",
+    "meaning": "To choose from a group of options.",
+    "example": "Please select one topic for your poster."
+  },
+  {
     "age": 2,
     "term": "concise",
     "meaning": "Giving the needed information in a few words.",
@@ -646,5 +1246,305 @@
     "term": "reservation",
     "meaning": "A concern or doubt about an idea or plan.",
     "example": "I like the proposal, but I have one reservation about the timeline."
+  },
+  {
+    "age": 2,
+    "term": "abstract",
+    "meaning": "About ideas rather than things you can touch or see.",
+    "example": "Fairness is an abstract idea we can discuss."
+  },
+  {
+    "age": 2,
+    "term": "accessibility",
+    "meaning": "How easily people can use or reach something.",
+    "example": "Captions improve the accessibility of the video."
+  },
+  {
+    "age": 2,
+    "term": "adaptable",
+    "meaning": "Able to change when circumstances change.",
+    "example": "Our plan was adaptable when the weather changed."
+  },
+  {
+    "age": 2,
+    "term": "adjacent",
+    "meaning": "Next to or very close to something.",
+    "example": "We met in the room adjacent to the library."
+  },
+  {
+    "age": 2,
+    "term": "advocate",
+    "meaning": "To publicly support an idea, cause, or group.",
+    "example": "They advocate for more trees near the school."
+  },
+  {
+    "age": 2,
+    "term": "allocate",
+    "meaning": "To set something aside for a particular use.",
+    "example": "We allocate ten minutes for each presentation."
+  },
+  {
+    "age": 2,
+    "term": "analogy",
+    "meaning": "A comparison that helps explain an idea.",
+    "example": "The teacher used a map as an analogy for the outline."
+  },
+  {
+    "age": 2,
+    "term": "anecdote",
+    "meaning": "A short story about a real event or experience.",
+    "example": "Grandpa told an anecdote about his first day at work."
+  },
+  {
+    "age": 2,
+    "term": "arbitrary",
+    "meaning": "Not based on a clear reason or rule.",
+    "example": "The seating order felt arbitrary until they explained it."
+  },
+  {
+    "age": 2,
+    "term": "assumption",
+    "meaning": "A belief taken as true without enough proof.",
+    "example": "We tested the assumption that warm water worked faster."
+  },
+  {
+    "age": 2,
+    "term": "authentic",
+    "meaning": "Real or genuine, rather than a copy or imitation.",
+    "example": "The museum displayed an authentic letter from the period."
+  },
+  {
+    "age": 2,
+    "term": "autonomy",
+    "meaning": "The freedom to make your own decisions.",
+    "example": "The group had autonomy over how to present its findings."
+  },
+  {
+    "age": 2,
+    "term": "bias",
+    "meaning": "A preference that can keep someone from judging fairly.",
+    "example": "The survey reduced bias by asking neutral questions."
+  },
+  {
+    "age": 2,
+    "term": "calibrate",
+    "meaning": "To adjust a measuring tool so its readings are correct.",
+    "example": "We used a known weight to calibrate the scale."
+  },
+  {
+    "age": 2,
+    "term": "capacity",
+    "meaning": "The most that something can hold or handle.",
+    "example": "The hall has a capacity of two hundred people."
+  },
+  {
+    "age": 2,
+    "term": "causation",
+    "meaning": "A relationship in which one thing makes another happen.",
+    "example": "A link between two trends does not prove causation."
+  },
+  {
+    "age": 2,
+    "term": "caveat",
+    "meaning": "A warning about a limit or condition.",
+    "example": "Her tip came with a caveat: it only worked offline."
+  },
+  {
+    "age": 2,
+    "term": "chronological",
+    "meaning": "Arranged in the order in which things happened.",
+    "example": "Put the photos in chronological order."
+  },
+  {
+    "age": 2,
+    "term": "cohesive",
+    "meaning": "Working or fitting together as a whole.",
+    "example": "A shared color scheme made the display feel cohesive."
+  },
+  {
+    "age": 2,
+    "term": "compatible",
+    "meaning": "Able to work well together or with something else.",
+    "example": "The cable is compatible with both devices."
+  },
+  {
+    "age": 2,
+    "term": "concurrent",
+    "meaning": "Happening during the same period.",
+    "example": "The festival held two concurrent workshops."
+  },
+  {
+    "age": 2,
+    "term": "consensus",
+    "meaning": "A general agreement within a group.",
+    "example": "We reached a consensus after hearing each suggestion."
+  },
+  {
+    "age": 2,
+    "term": "constraint",
+    "meaning": "A rule or condition that limits what is possible.",
+    "example": "A small budget was our biggest constraint."
+  },
+  {
+    "age": 2,
+    "term": "contingency",
+    "meaning": "A future event that might happen and may need a plan.",
+    "example": "We set aside funds for an unexpected contingency."
+  },
+  {
+    "age": 2,
+    "term": "converge",
+    "meaning": "To come together from different directions.",
+    "example": "The two paths converge at the market."
+  },
+  {
+    "age": 2,
+    "term": "corroborate",
+    "meaning": "To support a claim with other evidence.",
+    "example": "Two documents corroborate the date on the sign."
+  },
+  {
+    "age": 2,
+    "term": "criterion",
+    "meaning": "A standard used to make a judgment or decision.",
+    "example": "Clarity was one criterion for judging each poster."
+  },
+  {
+    "age": 2,
+    "term": "curate",
+    "meaning": "To select and organize items for a collection or display.",
+    "example": "The students helped curate a photo exhibit."
+  },
+  {
+    "age": 2,
+    "term": "defer",
+    "meaning": "To put off an action or decision until a later time.",
+    "example": "We agreed to defer the vote until everyone arrived."
+  },
+  {
+    "age": 2,
+    "term": "derive",
+    "meaning": "To get something from a source.",
+    "example": "We can derive the rule from the examples."
+  },
+  {
+    "age": 2,
+    "term": "diminish",
+    "meaning": "To become or make something smaller or weaker.",
+    "example": "The sound began to diminish as the bus drove away."
+  },
+  {
+    "age": 2,
+    "term": "discourse",
+    "meaning": "Written or spoken discussion of a topic.",
+    "example": "The talk added a fresh view to the public discourse."
+  },
+  {
+    "age": 2,
+    "term": "diverge",
+    "meaning": "To separate or go in different directions.",
+    "example": "The two trails diverge just past the bridge."
+  },
+  {
+    "age": 2,
+    "term": "empirical",
+    "meaning": "Based on observation or experiment.",
+    "example": "The team gathered empirical data from pond samples."
+  },
+  {
+    "age": 2,
+    "term": "encompass",
+    "meaning": "To include or cover a whole area or group of things.",
+    "example": "The courses encompass art, science, and history."
+  },
+  {
+    "age": 2,
+    "term": "enhance",
+    "meaning": "To improve the quality or value of something.",
+    "example": "A lamp can enhance the colors in a display."
+  },
+  {
+    "age": 2,
+    "term": "ethical",
+    "meaning": "Related to what is right and fair.",
+    "example": "The ethical choice was to credit every contributor."
+  },
+  {
+    "age": 2,
+    "term": "extrapolate",
+    "meaning": "To use known data to make a guess beyond it.",
+    "example": "We can't safely extrapolate a year's sales from one day."
+  },
+  {
+    "age": 2,
+    "term": "feasible",
+    "meaning": "Possible to do with the time or resources available.",
+    "example": "A smaller garden was feasible within our budget."
+  },
+  {
+    "age": 2,
+    "term": "formulate",
+    "meaning": "To work out and express an idea or plan clearly.",
+    "example": "We met to formulate a plan for the school fair."
+  },
+  {
+    "age": 2,
+    "term": "framework",
+    "meaning": "A basic structure that guides how something is done.",
+    "example": "The outline gave us a framework for the report."
+  },
+  {
+    "age": 2,
+    "term": "incentive",
+    "meaning": "Something that encourages someone to do something.",
+    "example": "Extra library time was an incentive to read more."
+  },
+  {
+    "age": 2,
+    "term": "incremental",
+    "meaning": "Happening in a series of small steps.",
+    "example": "Incremental changes made the site easier to read."
+  },
+  {
+    "age": 2,
+    "term": "indicator",
+    "meaning": "A sign or measurement that shows how something is going.",
+    "example": "Attendance is one indicator of interest in a club."
+  },
+  {
+    "age": 2,
+    "term": "inference",
+    "meaning": "A conclusion based on clues or evidence.",
+    "example": "My inference was that the room had been used for art."
+  },
+  {
+    "age": 2,
+    "term": "integrity",
+    "meaning": "The quality of being honest and sticking to your values.",
+    "example": "Returning the lost wallet showed integrity."
+  },
+  {
+    "age": 2,
+    "term": "mitigate",
+    "meaning": "To make a problem or its effects less severe.",
+    "example": "The shade trees help mitigate the heat in the yard."
+  },
+  {
+    "age": 2,
+    "term": "nuance",
+    "meaning": "A small but important difference or detail.",
+    "example": "Her tone added a nuance the written words missed."
+  },
+  {
+    "age": 2,
+    "term": "plausible",
+    "meaning": "Believable or likely enough to be true.",
+    "example": "That was a plausible explanation for the missing key."
+  },
+  {
+    "age": 2,
+    "term": "pragmatic",
+    "meaning": "Focused on what works in a real situation.",
+    "example": "A pragmatic plan used the supplies we already had."
   }
 ]
