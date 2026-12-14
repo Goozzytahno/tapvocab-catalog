@@ -1546,5 +1546,365 @@
     "term": "pragmatic",
     "meaning": "Focused on what works in a real situation.",
     "example": "A pragmatic plan used the supplies we already had."
+  },
+  {
+    "age": 0,
+    "term": "across",
+    "meaning": "From one side to the other.",
+    "example": "We walked across the bridge."
+  },
+  {
+    "age": 0,
+    "term": "behind",
+    "meaning": "At the back of something.",
+    "example": "Her shoes were behind the door."
+  },
+  {
+    "age": 0,
+    "term": "blink",
+    "meaning": "To close and open your eyes quickly.",
+    "example": "Bright sunlight made me blink."
+  },
+  {
+    "age": 0,
+    "term": "bump",
+    "meaning": "To hit something by accident.",
+    "example": "I tried not to bump the table."
+  },
+  {
+    "age": 0,
+    "term": "clap",
+    "meaning": "To hit your hands together to make a sound.",
+    "example": "We clap when the song ends."
+  },
+  {
+    "age": 0,
+    "term": "crunch",
+    "meaning": "To make a sharp sound when you bite or press something.",
+    "example": "Dry leaves crunch under my feet."
+  },
+  {
+    "age": 0,
+    "term": "drag",
+    "meaning": "To pull something along the ground.",
+    "example": "We took turns trying to drag the sack."
+  },
+  {
+    "age": 0,
+    "term": "drip",
+    "meaning": "To fall in drops.",
+    "example": "Water began to drip from the tap."
+  },
+  {
+    "age": 0,
+    "term": "frown",
+    "meaning": "To pull your eyebrows together, often when upset.",
+    "example": "I saw Dad frown when the puzzle piece went missing."
+  },
+  {
+    "age": 0,
+    "term": "grip",
+    "meaning": "To hold something tightly.",
+    "example": "Grip the handle with both hands."
+  },
+  {
+    "age": 0,
+    "term": "kneel",
+    "meaning": "To go down onto one or both knees.",
+    "example": "We kneel on the mat to look under the bed."
+  },
+  {
+    "age": 0,
+    "term": "lean",
+    "meaning": "To bend or rest against something.",
+    "example": "Please don't lean against the wet wall."
+  },
+  {
+    "age": 0,
+    "term": "nod",
+    "meaning": "To move your head down and up, often to say yes.",
+    "example": "I nod when I agree with a friend."
+  },
+  {
+    "age": 0,
+    "term": "rattle",
+    "meaning": "To make quick little knocking sounds.",
+    "example": "The keys rattle in my pocket."
+  },
+  {
+    "age": 0,
+    "term": "slide",
+    "meaning": "To move smoothly along a surface.",
+    "example": "I watched my eraser slide off the desk."
+  },
+  {
+    "age": 0,
+    "term": "stretch",
+    "meaning": "To reach with your body as far as you can.",
+    "example": "I had to stretch to reach the top shelf."
+  },
+  {
+    "age": 0,
+    "term": "sway",
+    "meaning": "To move slowly from side to side.",
+    "example": "Tall grass can sway in the wind."
+  },
+  {
+    "age": 0,
+    "term": "tap",
+    "meaning": "To touch or hit something lightly.",
+    "example": "Tap my shoulder when it is my turn."
+  },
+  {
+    "age": 0,
+    "term": "tilt",
+    "meaning": "To tip to one side.",
+    "example": "Tilt the jug a little to pour the water."
+  },
+  {
+    "age": 0,
+    "term": "trace",
+    "meaning": "To follow the shape of a line or picture.",
+    "example": "Trace the circle with your finger."
+  },
+  {
+    "age": 1,
+    "term": "deduct",
+    "meaning": "To take an amount away from a total.",
+    "example": "Deduct the cost of the bus ticket from the money we collected."
+  },
+  {
+    "age": 1,
+    "term": "brittle",
+    "meaning": "Hard but easy to break.",
+    "example": "The old plastic ruler was so brittle that it snapped."
+  },
+  {
+    "age": 1,
+    "term": "circulate",
+    "meaning": "To move around or pass from person to person.",
+    "example": "The sign-up sheet will circulate during the meeting."
+  },
+  {
+    "age": 1,
+    "term": "condense",
+    "meaning": "To shorten writing without losing its main point.",
+    "example": "We had to condense our report into one paragraph."
+  },
+  {
+    "age": 1,
+    "term": "consistent",
+    "meaning": "Staying the same over time or across different cases.",
+    "example": "We used a consistent set of rules for every round."
+  },
+  {
+    "age": 1,
+    "term": "dedicate",
+    "meaning": "To set aside time, space, or effort for a purpose.",
+    "example": "We decided to dedicate one shelf to library returns."
+  },
+  {
+    "age": 1,
+    "term": "eliminate",
+    "meaning": "To remove something completely or rule it out.",
+    "example": "We can eliminate any answer that is larger than the total."
+  },
+  {
+    "age": 1,
+    "term": "erode",
+    "meaning": "To wear away gradually.",
+    "example": "Rain can erode the soil beside an unpaved road."
+  },
+  {
+    "age": 1,
+    "term": "format",
+    "meaning": "The way information is arranged or presented.",
+    "example": "The timetable uses a format that is easy to read on a phone."
+  },
+  {
+    "age": 1,
+    "term": "durable",
+    "meaning": "Able to last a long time without breaking or wearing out.",
+    "example": "We chose a durable bag for carrying books every day."
+  },
+  {
+    "age": 1,
+    "term": "inspect",
+    "meaning": "To look at something carefully to check its condition.",
+    "example": "We stopped to inspect the fence after the storm."
+  },
+  {
+    "age": 1,
+    "term": "landmark",
+    "meaning": "A place or object that helps people recognize where they are.",
+    "example": "The tall clock is a useful landmark near the station."
+  },
+  {
+    "age": 1,
+    "term": "negotiate",
+    "meaning": "To talk with someone to reach an agreement.",
+    "example": "The two clubs had to negotiate over who could use the hall first."
+  },
+  {
+    "age": 1,
+    "term": "organism",
+    "meaning": "An individual living thing, such as a plant or animal.",
+    "example": "Each organism in the pond needs somewhere to live."
+  },
+  {
+    "age": 1,
+    "term": "overlook",
+    "meaning": "To fail to notice or consider something.",
+    "example": "It is easy to overlook the last line of the instructions."
+  },
+  {
+    "age": 1,
+    "term": "proportion",
+    "meaning": "A part or share of a whole.",
+    "example": "A large proportion of the class walked to school."
+  },
+  {
+    "age": 1,
+    "term": "replenish",
+    "meaning": "To fill up a supply again after some has been used.",
+    "example": "We stopped to replenish our water supply before the walk."
+  },
+  {
+    "age": 1,
+    "term": "retrieve",
+    "meaning": "To get something back from where it was left or stored.",
+    "example": "Kwame went back to retrieve his notebook from the desk."
+  },
+  {
+    "age": 1,
+    "term": "retain",
+    "meaning": "To keep something instead of losing or giving it up.",
+    "example": "This type of soil can retain water for several days."
+  },
+  {
+    "age": 1,
+    "term": "verify",
+    "meaning": "To check that something is true, correct, or complete.",
+    "example": "Please verify the meeting time before printing the poster."
+  },
+  {
+    "age": 2,
+    "term": "adamant",
+    "meaning": "Firmly set on a decision or belief.",
+    "example": "Mina was adamant that everyone who painted the mural get credit."
+  },
+  {
+    "age": 2,
+    "term": "analogous",
+    "meaning": "Similar in a way that makes a comparison useful.",
+    "example": "A library index is analogous to a map of the collection."
+  },
+  {
+    "age": 2,
+    "term": "anomaly",
+    "meaning": "Something unusual that does not fit a pattern.",
+    "example": "One blank row was an anomaly in the completed survey."
+  },
+  {
+    "age": 2,
+    "term": "arduous",
+    "meaning": "Demanding a great deal of effort.",
+    "example": "Sorting the unlabeled photos was arduous even with ten helpers."
+  },
+  {
+    "age": 2,
+    "term": "capricious",
+    "meaning": "Changing suddenly and unpredictably.",
+    "example": "The club's capricious rules made it hard to plan a fundraiser."
+  },
+  {
+    "age": 2,
+    "term": "catalyst",
+    "meaning": "Something that starts or speeds up a change.",
+    "example": "The repair workshop was the catalyst for a monthly event."
+  },
+  {
+    "age": 2,
+    "term": "construe",
+    "meaning": "To understand words or actions in a particular way.",
+    "example": "I construed the blank line as space for a comment."
+  },
+  {
+    "age": 2,
+    "term": "discern",
+    "meaning": "To notice something hard to see, hear, or tell apart.",
+    "example": "Kojo could discern a second drum beneath the louder beat."
+  },
+  {
+    "age": 2,
+    "term": "emulate",
+    "meaning": "To try to match someone you admire.",
+    "example": "Ama tried to emulate her aunt's way of welcoming shy guests."
+  },
+  {
+    "age": 2,
+    "term": "exacerbate",
+    "meaning": "To make an existing difficulty worse.",
+    "example": "An earlier deadline would exacerbate the scheduling problem."
+  },
+  {
+    "age": 2,
+    "term": "finesse",
+    "meaning": "Skill in handling a delicate or challenging situation.",
+    "example": "With finesse, the chair gave both sides a chance to speak."
+  },
+  {
+    "age": 2,
+    "term": "inadvertent",
+    "meaning": "Happening without anyone intending it.",
+    "example": "An inadvertent tap muted the microphone."
+  },
+  {
+    "age": 2,
+    "term": "juxtapose",
+    "meaning": "To set things side by side so people can compare them.",
+    "example": "The poster juxtaposes a flood map with photos of dry streets."
+  },
+  {
+    "age": 2,
+    "term": "nascent",
+    "meaning": "Just starting to form or develop.",
+    "example": "The nascent chess club had four members and a borrowed board."
+  },
+  {
+    "age": 2,
+    "term": "onerous",
+    "meaning": "Requiring a burdensome amount of work or effort.",
+    "example": "Filing a new form for every practice soon became onerous."
+  },
+  {
+    "age": 2,
+    "term": "precarious",
+    "meaning": "Unstable and likely to fail or give way.",
+    "example": "The boxes formed a precarious stack beside the doorway."
+  },
+  {
+    "age": 2,
+    "term": "reticent",
+    "meaning": "Reluctant to speak or share what you think.",
+    "example": "Esi was reticent in the meeting but wrote a detailed reply."
+  },
+  {
+    "age": 2,
+    "term": "scrupulous",
+    "meaning": "Very careful about getting details right or acting fairly.",
+    "example": "The editor was scrupulous about crediting each photographer."
+  },
+  {
+    "age": 2,
+    "term": "succinct",
+    "meaning": "Expressing an idea clearly in very few words.",
+    "example": "Her succinct reply gave us the date and place in one sentence."
+  },
+  {
+    "age": 2,
+    "term": "surmise",
+    "meaning": "To form a guess from limited evidence.",
+    "example": "From the empty bike racks, I surmised that practice had ended."
   }
 ]
